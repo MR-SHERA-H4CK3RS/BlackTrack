@@ -1,0 +1,4 @@
+Flask>=3.0,<4.0
+requests>=2.31,<3.0
+colorama>=0.4.6,<1.0
+pyngrok>=7.2,<8.0
